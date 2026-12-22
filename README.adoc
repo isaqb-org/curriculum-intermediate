@@ -25,7 +25,7 @@ based on a set of AsciiDoc files.
 
 |`docs/`
 |The curriculum content. `curriculum-template.adoc` is the root structure file;
-content is organized into `00a-preamble/`, `00b-basics/`, one `NN-module-block-N/`
+content is organized into `00a-preamble/`, `00b-basics/`, one `NN-<short-title>/`
 directory per learning module, `20-examples/` and `99-references/`. Per-curriculum
 configuration lives in `docs/config/setup.adoc`.
 
