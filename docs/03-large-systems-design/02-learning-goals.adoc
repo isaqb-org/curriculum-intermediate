@@ -1,31 +1,44 @@
 === {learning-goals}
 
 // tag::DE[]
-[[LZ-3-1]]
-==== LZ 3-1: Dies ist das erste Lernziel in Kapitel 3, das mit xyz
-
-Hier wird beschrieben, was Teilnehmer:innen in diesem Lernziel lernen sollen. Das kann in Prosa-Text
-in ganzen Sätzen oder in Aufzählungen mit Unterpunkten erfolgen. Dabei kann auch unterschieden werden,
-wie wichtig einzelne Aspekte des Lernziels sind. Es kann hier bereits auf Literatur verwiesen werden.
-
-* Erstes Teilziel
-* Zweites Unterthema
-* Dritter Aspekt
-
-[[LZ-3-2]]
-==== LZ 3-2: Hier ist ein zweites Lernziel in diesem Kapitel
-tbd.
-
 // end::DE[]
 
 // tag::EN[]
 [[LG-3-1]]
-==== LG 3-1: TBD
-tbd.
+==== LG 3-1: Explain and Apply Design Principles (R1-R3)
+
+Software architects can explain and apply design principles for large systems, in particular:
+
+* Liskov substitution principle as a way to achieve consistency, conceptual integrity and robustness (in the sense of type safety) (R3)
+* expect errors
+** as a means to design robust and resilient systems (R3)
+** as a generalization of the robustness principle (_Postel's law_) (R2)
+* make illegal states unrepresentable, as a design principle to improve robustness (R2)
 
 [[LG-3-2]]
-==== LG 3-2: TBD
-tbd.
+==== LG 3-2: Describe, Explain and Apply Important Architectural Patterns (R1, R3)
+
+Software architects can describe and explain the following patterns, name their advantages and disadvantages, and decide when to apply them (R3):
+
+* ports and adapters (synonyms: hexagonal architecture, onion architecture, clean architecture)
+* blackboard
+* plugin
+* MVC (Model View Controller), MVVM (Model View ViewModel), MVU (Model View Update), PAC (Presentation Abstraction Control)
+* observer, visitor, combinator
+
+Patterns for distributed systems are covered in chapter 4.
+
+[[LG-3-3]]
+==== LG 3-3: Identify Cross-Cutting Concerns and Design and Implement Cross-Cutting Concepts (R1)
+
+Software architects are able to:
+
+* explain the significance of cross-cutting concerns
+* identify cross-cutting concerns
+* design cross-cutting concepts, for example persistence, communication, GUI, error handling, concurrency, energy efficiency
+* identify and assess potential interdependencies.
+
+Software architects know that such cross-cutting concepts may be re-used across systems.
 // end::EN[]
 
 [NOTE]
