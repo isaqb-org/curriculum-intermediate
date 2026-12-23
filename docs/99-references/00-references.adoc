@@ -35,6 +35,10 @@ ATTENTION: labels have to be non-numeric.
 
 - [[[clements,Clements et al. 2003]]] Clements, P., F. Bachmann, L. Bass, D. Garlan, J. Ivers et al.: Documenting Software Architectures – Views and Beyond. Addison Wesley, 2003.
 
+**F**
+
+- [[[ford,Ford et al. 2017]]] Ford, N., Parsons, R. und Kua, P. (2017): Building Evolutionary Architectures. O'Reilly.
+
 **H**
 
 - [[[hargis,Hargis 2004]]] Hargis, Gretchen et al.: Quality Technical Information: A Handbook for Writers and Editors. Prentice Hall, IBM Press, 2004.

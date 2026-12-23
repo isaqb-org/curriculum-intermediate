@@ -1,23 +1,33 @@
 === {learning-goals}
 
 // tag::DE[]
-[[LZ-1-1]]
-==== LZ 1-1: Dies ist das erste Lernziel, in Kategorie xy
-Hier wird beschrieben, was Teilnehmer:innen in diesem Lernziel lernen sollen. Das kann in Prosa-Text
-in ganzen Sätzen oder in Aufzählungen mit Unterpunkten erfolgen. Dabei kann auch unterschieden werden,
-wie wichtig einzelne Aspekte des Lernziels sind. Es kann hier bereits auf Literatur verwiesen werden.
-
-* Erstes Teilziel
-* Zweites Unterthema
-* Dritter Aspekt
-
-
 // end::DE[]
 
 // tag::EN[]
 [[LG-1-1]]
-==== LG 1-1: The is the first learning goal, in category xy
-tbd.
+==== LG 1-1: Relate the Role of Software Architects to Other Stakeholders (R1)
+
+Software architects are able to explain their role.
+They should adapt their contribution to system development depending on the specific context and in relation to other stakeholders and organizational units, in particular to:
+
+* product management and product owners
+* project managers
+* requirements engineers (requirements or business analysts, requirements managers, system analysts, business owners, subject-matter experts, etc.)
+* developers
+* quality assurance and testers
+* IT operators and administrators (applies primarily to production environments or data centers for information systems)
+* hardware developers and system architects (applies primarily to embedded and hardware-related systems)
+* enterprise architects and architecture board members
+
+[[LG-1-2]]
+==== LG 1-2: Know and Apply Approaches to Architecture Development (R3)
+
+Software architects know different approaches to developing architectures, can explain their principles, advantages and disadvantages, and can choose a suitable approach for a given context:
+
+* evolutionary architecture, see <<ford>> (R3)
+* quality-driven software architecture, see <<bass>> (R3)
+* functional software architecture (R3)
+* model-driven and model-based design, including simulation (R3)
 // end::EN[]
 
 [NOTE]
