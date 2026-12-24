@@ -1,31 +1,64 @@
 === {learning-goals}
 
 // tag::DE[]
-[[LZ-4-1]]
-==== LZ 4-1: Dies ist das erste Lernziel in Kapitel 4, das mit xyz
-
-Hier wird beschrieben, was Teilnehmer:innen in diesem Lernziel lernen sollen. Das kann in Prosa-Text
-in ganzen Sätzen oder in Aufzählungen mit Unterpunkten erfolgen. Dabei kann auch unterschieden werden,
-wie wichtig einzelne Aspekte des Lernziels sind. Es kann hier bereits auf Literatur verwiesen werden.
-
-* Erstes Teilziel
-* Zweites Unterthema
-* Dritter Aspekt
-
-[[LZ-4-2]]
-==== LZ 4-2: Hier ist ein zweites Lernziel in diesem Kapitel
-tbd.
-
 // end::DE[]
 
 // tag::EN[]
 [[LG-4-1]]
-==== LG 4-1: TBD
+==== LG 4-1: Know the Constraints of Distributed Systems (R3)
+
 tbd.
 
 [[LG-4-2]]
-==== LG 4-2: TBD
+==== LG 4-2: Know Design Approaches for Distributed Systems (R3)
+
+Software architects know design approaches for distributed systems, for example:
+
+* event-driven architecture
+* CAP theorem
+* tbd.
+
+[[LG-4-3]]
+==== LG 4-3: Describe, Explain and Apply Patterns for Distributed Systems (R3)
+
+Software architects can describe and explain the following patterns, name their advantages and disadvantages, and decide when to apply them:
+
+* microservices
+* service-oriented architecture (SOA)
+* event sourcing
+* CQRS (Command-Query-Responsibility-Segregation)
+* remote procedure call
+* event-driven architecture
+* broker
+* proxy
+* integration and messaging patterns
+
+[[LG-4-4]]
+==== LG 4-4: Know Fundamental Principles of Software Deployment (R3)
+
+Software architects:
+
+* know that software deployment is the process of making new or updated software available to its users
+* are able to name and explain fundamental concepts of software deployment:
+** automated deployments
+** repeatable builds
+** consistent environments (e.g. use immutable and disposable infrastructure)
+** put everything under version-control
+** releases are easy-to-undo
+
+[[LG-4-5]]
+==== LG 4-5: Know Cloud Architecture Concepts (R3)
+
 tbd.
+
+[[LG-4-6]]
+==== LG 4-6: Design and Define Interfaces (R1-R3)
+
+Software architects can design and specify interfaces for distributed systems.
+In addition to the interface characteristics known from the foundation level, they know implementation approaches for synchronous remote service interfaces (R3):
+
+* procedure-oriented (e.g. GraphQL or WS-*/SOAP-based web services)
+* resource-oriented (REST, REpresentational State Transfer)
 // end::EN[]
 
 [NOTE]
