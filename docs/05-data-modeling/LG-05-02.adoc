@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-05-02]]
+==== LZ 05-02: Konsistenz, Transaktionen und nebenläufigen Zugriff verstehen (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-02]]
+==== LG 05-02: Understand Consistency, Transactions and Concurrent Access (R3)
+
+tbd.
+// end::EN[]

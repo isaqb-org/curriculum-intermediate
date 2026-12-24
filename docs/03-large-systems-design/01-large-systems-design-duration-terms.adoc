@@ -1,0 +1,49 @@
+// tag::DE[]
+== Entwurf großer Systeme
+
+|===
+| Dauer: 120 Min. | Übungszeit: 60 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, Entwurfsprinzipien und Architekturmuster beim Entwurf großer Systeme gezielt auszuwählen und anzuwenden.
+Sie lernen die Vor- und Nachteile von Mustern abzuwägen und Querschnittskonzepte für große Systeme zu entwerfen und umzusetzen.
+
+=== Wesentliche Begriffe
+
+Entwurfsprinzipien;
+Liskov'sches Substitutionsprinzip;
+{glossary_url}make-illegal-states-unrepresentable[Make illegal states unrepresentable];
+Architekturmuster;
+Ports and Adapters (Hexagonale Architektur);
+Blackboard;
+Plugin;
+{glossary_url}cross-cutting-concern[Querschnittsthemen];
+Querschnittskonzepte
+// end::DE[]
+
+// tag::EN[]
+== Large Systems Design
+
+|===
+| Duration: 120 min. | Exercises: 60 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to select and apply design principles and architectural patterns when designing large systems.
+Participants learn to weigh the advantages and disadvantages of patterns and to design and implement cross-cutting concepts for large systems.
+
+=== Essential Terms
+
+design principles;
+Liskov substitution principle;
+{glossary_url}make-illegal-states-unrepresentable[make illegal states unrepresentable];
+architectural patterns;
+ports and adapters (hexagonal architecture);
+blackboard;
+plugin;
+{glossary_url}cross-cutting-concern[cross-cutting concerns];
+cross-cutting concepts
+// end::EN[]

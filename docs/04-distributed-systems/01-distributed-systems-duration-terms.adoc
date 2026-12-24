@@ -1,0 +1,59 @@
+// tag::DE[]
+== Verteilte Systeme
+
+|===
+| Dauer: 180 Min. | Übungszeit: 60 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, verteilte Systeme zu entwerfen.
+Sie lernen die Randbedingungen und Herausforderungen verteilter Systeme, Entwurfsansätze und Muster, die Prinzipien des Software-Deployments sowie den Entwurf und die Spezifikation von Schnittstellen kennen.
+
+=== Wesentliche Begriffe
+
+{glossary_url}distributed-system[verteiltes System];
+CAP-Theorem;
+Event-Driven Architecture;
+{glossary_url}microservice[Microservices];
+{glossary_url}service-oriented-architecture[SOA];
+{glossary_url}event-sourcing[Event Sourcing];
+{glossary_url}cqrs[CQRS];
+{glossary_url}remote-procedure-call[Remote Procedure Call];
+{glossary_url}broker[Broker];
+{glossary_url}proxy[Proxy];
+Software-Deployment;
+Cloud;
+{glossary_url}interface[Schnittstelle];
+REST
+// end::DE[]
+
+// tag::EN[]
+== Distributed Systems
+
+|===
+| Duration: 180 min. | Exercises: 60 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to design distributed systems.
+They learn about the constraints and challenges of distributed systems, design approaches and patterns, the principles of software deployment, and the design and specification of interfaces.
+
+=== Essential Terms
+
+{glossary_url}distributed-system[distributed system];
+CAP theorem;
+event-driven architecture;
+{glossary_url}microservice[microservices];
+{glossary_url}service-oriented-architecture[SOA];
+{glossary_url}event-sourcing[event sourcing];
+{glossary_url}cqrs[CQRS];
+{glossary_url}remote-procedure-call[remote procedure call];
+{glossary_url}broker[broker];
+{glossary_url}proxy[proxy];
+software deployment;
+cloud;
+{glossary_url}interface[interface];
+REST
+// end::EN[]

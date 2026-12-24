@@ -1,0 +1,21 @@
+// tag::DE[]
+[[LG-04-02]]
+==== LZ 04-02: Entwurfsansätze für verteilte Systeme kennen (R3)
+
+Softwarearchitekt:innen kennen Entwurfsansätze für verteilte Systeme, beispielsweise:
+
+* Event-Driven Architecture
+* CAP-Theorem
+* tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-04-02]]
+==== LG 04-02: Know Design Approaches for Distributed Systems (R3)
+
+Software architects know design approaches for distributed systems, for example:
+
+* event-driven architecture
+* CAP theorem
+* tbd.
+// end::EN[]

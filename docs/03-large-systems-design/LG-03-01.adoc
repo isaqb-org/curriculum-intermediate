@@ -1,0 +1,28 @@
+// tag::DE[]
+[[LG-03-01]]
+==== LZ 03-01: Entwurfsprinzipien erläutern und anwenden (R1-R3)
+
+Softwarearchitekt:innen können Entwurfsprinzipien für große Systeme erläutern und anwenden, insbesondere:
+
+* Liskov'sches Substitutionsprinzip als eine Möglichkeit, Konsistenz, konzeptionelle Integrität und Robustheit (im Sinne von Typsicherheit) zu erreichen (R3)
+* Erwarte Fehler
+** als Mittel für den Entwurf robuster und widerstandsfähiger Systeme (R3)
+** als eine Verallgemeinerung des Robustheitsgrundsatzes (_Postel's law_) (R2)
+* {glossary_url}make-illegal-states-unrepresentable[Make illegal states unrepresentable] als ein Entwurfsprinzip, um die Robustheit zu verbessern (R2)
+// end::DE[]
+
+// tag::EN[]
+[[LG-03-01]]
+==== LG 03-01: Explain and Apply Design Principles (R1-R3)
+
+Software architects can explain and apply design principles for large systems, in particular:
+
+* Liskov substitution principle as a way to achieve consistency, conceptual integrity and robustness (in the sense of type safety) (R3)
+* expect errors
+** as a means to design robust and resilient systems (R3)
+** as a generalization of the robustness principle (_Postel's law_) (R2)
+* {glossary_url}make-illegal-states-unrepresentable[make illegal states unrepresentable], as a design principle to improve robustness (R2)
+// end::EN[]
+
+===== {references}
+<<starke>>

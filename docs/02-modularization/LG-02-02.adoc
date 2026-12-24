@@ -1,0 +1,24 @@
+// tag::DE[]
+[[LG-02-02]]
+==== LZ 02-02: Modularität erreichen und erhalten (R2-R3)
+
+Softwarearchitekt:innen kennen Techniken, um Modularität zu erreichen und zu erhalten, beispielsweise:
+
+* Reduktion von Kopplung, etwa durch Muster und grundlegende Entwurfsprinzipien
+* Externalisierung von Abhängigkeiten, d.h. konkrete Abhängigkeiten erst zur Installations- oder Laufzeit festlegen, etwa durch Anwendung von {glossary_url}dependency-injection[Dependency Injection]
+* Erhalt der Modularität über die Lebensdauer eines Systems
+// end::DE[]
+
+// tag::EN[]
+[[LG-02-02]]
+==== LG 02-02: Achieve and Maintain Modularity (R2-R3)
+
+Software architects know techniques for achieving and maintaining modularity, for example:
+
+* reducing coupling, e.g. by applying patterns and fundamental design principles
+* externalizing dependencies, i.e. defining concrete dependencies at installation or runtime, for example by using {glossary_url}dependency-injection[dependency injection]
+* keeping modularity intact over the lifetime of a system
+// end::EN[]
+
+===== {references}
+<<bass>>, <<clements>>

@@ -1,0 +1,45 @@
+// tag::DE[]
+=== Voraussetzungen
+
+====
+Der iSAQB e. V. kann in Zertifizierungsprüfungen die hier genannten Voraussetzungen durch entsprechende Fragen prüfen.
+====
+
+Teilnehmende sollten die im Nachfolgenden genannten Kenntnisse und/oder Erfahrung mitbringen.
+Insbesondere bilden substanzielle praktische Erfahrungen aus Entwurf und Entwicklung von IT-Systemen im Team eine wichtige Voraussetzung zum Verständnis des vermittelten Lernstoffes und für eine erfolgreiche Zertifizierung.
+
+* erfolgreiche Zertifizierung zum _Certified Professional for Software Architecture – Foundation Level_ (CPSA-F)
+* mindestens zwei Jahre praktische Erfahrung in Entwurf und Entwicklung von IT-Systemen in Teams
+* Kenntnisse und praktische Erfahrung in mindestens einer höheren Programmiersprache
+* praktische Erfahrung mit dem Entwurf oder der Weiterentwicklung eines Systems mit mehreren Bausteinen und Schnittstellen
+
+Hilfreich für das Verständnis einiger Konzepte sind darüber hinaus:
+
+* praktische Erfahrung in Konzeption und Implementierung verteilt ablaufender Anwendungen, wie etwa Client/Server-Systeme, Web-Anwendungen oder Services
+* Grundkenntnisse in Datenbanken und Datenmodellierung
+* Grundkenntnisse im automatisierten Testen von Software und im Betrieb von Software (Build, Deployment)
+* Erfahrung in der Dokumentation von Systementwürfen oder technischen Konzepten
+// end::DE[]
+
+// tag::EN[]
+=== Prerequisites
+
+====
+The iSAQB e. V. may check the following prerequisites in certification examinations via corresponding questions.
+====
+
+Participants should have the following knowledge and/or experience.
+In particular, substantial practical experience from designing and developing IT systems in a team is an important prerequisite for understanding the learning material and successful certification.
+
+* successful certification as a _Certified Professional for Software Architecture – Foundation Level_ (CPSA-F)
+* at least two years of practical experience in designing and developing IT systems in teams
+* knowledge of and practical experience with at least one higher programming language
+* practical experience in designing or evolving a system consisting of several building blocks and interfaces
+
+Furthermore, the following will be useful for understanding several concepts:
+
+* practical experience in designing and implementing distributed applications, such as client-server systems, web applications or services
+* basic knowledge of databases and data modeling
+* basic knowledge of automated software testing and of operating software (build, deployment)
+* experience in documenting system designs or technical concepts
+// end::EN[]

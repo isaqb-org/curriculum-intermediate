@@ -1,0 +1,49 @@
+// tag::DE[]
+== Organisation und Ansätze der Architekturarbeit
+
+|===
+| Dauer: 60 Min. | Übungszeit: 30 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Rolle von Softwarearchitekt:innen im organisatorischen Kontext und ihre Interaktion mit anderen Stakeholdern zu vertiefen, damit die Teilnehmenden einen effektiven Beitrag zu verschiedenartigen Softwareentwicklungsprojekten leisten können.
+Sie lernen außerdem verschiedene Ansätze der Architekturentwicklung kennen und können deren Eignung für einen gegebenen Kontext beurteilen.
+
+=== Wesentliche Begriffe
+
+{glossary_url}stakeholder[Stakeholder];
+Rolle;
+Organisationseinheiten;
+evolutionäre Architektur;
+Quality-Driven Software Architecture;
+funktionale Softwarearchitektur;
+modellbasierter Entwurf;
+modellgetriebener Entwurf;
+Simulation
+// end::DE[]
+
+// tag::EN[]
+== Architecture Organization and Approaches
+
+|===
+| Duration: 60 min. | Exercises: 30 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to deepen the role of software architects in the organizational context and their interaction with other stakeholders, enabling participants to contribute effectively to diverse software development projects.
+Participants also learn about different approaches to architecture development and are able to assess their suitability for a given context.
+
+=== Essential Terms
+
+{glossary_url}stakeholder[stakeholder];
+role;
+organizational units;
+evolutionary architecture;
+quality-driven software architecture;
+functional software architecture;
+model-based design;
+model-driven design;
+simulation
+// end::EN[]

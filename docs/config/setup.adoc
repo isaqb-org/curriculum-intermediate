@@ -1,8 +1,9 @@
 :doctype: book
 :icons: font
-:sectnumlevels: 2
+:sectnumlevels: 1
 :imagesdir: images
 :!chapter-signifier:
+:figure-caption!:
 
 ifdef::prepress[]
 :media: prepress
@@ -16,14 +17,33 @@ endif::[]
 // additional markers might be configured here!
 :include_configuration: tags=**;{language};!*
 
-:curriculum-short: MODULKUERZEL
+:curriculum-short: CPSA-I
 
 ifeval::["{language}" == "DE"]
-:curriculum-name: MODULNAME IN VOLLER LAENGE
-:curriculum-header-title: iSAQB-Curriculum für Advanced Level: {curriculum-short}
+:curriculum-name: Intermediate Level
+:curriculum-header-title: iSAQB Curriculum für Intermediate Level
+
+// iSAQB maintains and publishes a "Glossary of Software Architecture Terminology"
+// (https://public.isaqb.org/glossary)
+:glossary_url: https://public.isaqb.org/glossary/glossary-de.html#term-
 endif::[]
 
 ifeval::["{language}" == "EN"]
-:curriculum-name: FULL NAME OF MODULE
-:curriculum-header-title: iSAQB curriculum for Advanced Level: {curriculum-short}
+:curriculum-name: Intermediate Level
+:curriculum-header-title: iSAQB Curriculum for Intermediate Level
+
+// iSAQB maintains and publishes a "Glossary of Software Architecture Terminology"
+// (https://public.isaqb.org/glossary)
+:glossary_url: https://public.isaqb.org/glossary/glossary-en.html#term-
+endif::[]
+
+// title definitions for proper formatting in PDF and HTML – DO NOT TOUCH
+ifdef::backend-pdf[]
+:title-break: :{sp}
+:toc: macro
+:toc-placement: macro
+endif::[]
+ifndef::backend-pdf[]
+:title-break: pass:q[<br>]
+:toc: left
 endif::[]

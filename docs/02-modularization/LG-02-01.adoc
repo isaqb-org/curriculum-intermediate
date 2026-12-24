@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-02-01]]
+==== LZ 02-01: Anforderungen und Spezifikationen als Grundlage der Modularisierung nutzen (R2)
+
+tbd. (Schnittstelle zum IREB ist noch zu klären)
+// end::DE[]
+
+// tag::EN[]
+[[LG-02-01]]
+==== LG 02-01: Use Requirements and Specifications as a Basis for Modularization (R2)
+
+tbd. (interface to IREB to be clarified)
+// end::EN[]

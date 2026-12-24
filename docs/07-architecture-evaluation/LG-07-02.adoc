@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-07-02]]
+==== LZ 07-02: Architektur quantitativ analysieren (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-07-02]]
+==== LG 07-02: Analyze Architecture Quantitatively (R3)
+
+tbd.
+// end::EN[]

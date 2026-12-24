@@ -1,0 +1,75 @@
+// tag::DE[]
+=== Struktur, Dauer, Didaktik
+
+Die in den nachfolgenden Kapiteln des Lehrplans genannten Zeiten sind lediglich Empfehlungen.
+Die Dauer einer Schulung sollte mindestens 3 Tage betragen, kann aber durchaus länger sein.
+Anbieter können sich durch Dauer, Didaktik, Art und Aufbau der Übungen sowie der detaillierten Kursgliederung voneinander unterscheiden.
+Insbesondere die Art (fachliche und technische Domänen) der Beispiele und Übungen können die jeweiligen Schulungsanbieter individuell festlegen.
+
+**Anmerkung:** Die Reihenfolge der Kapitel gibt nicht die Struktur eines Trainings vor.
+Trainingsanbieter können die Reihenfolge beliebig für ihr didaktisches Konzept anpassen.
+
+[cols="<,>", options="header,footer"]
+|===
+| Inhalt | Empfohlene Dauer (min)
+
+| 1. Organisation und Ansätze der Architekturarbeit | 90
+
+| 2. Modularisierung | 150
+
+| 3. Entwurf großer Systeme | 180
+
+| 4. Verteilte Systeme | 240
+
+| 5. Datenmodellierung | 90
+
+| 6. Testbare Architektur | 90
+
+| 7. Architekturbewertung und -analyse | 150
+
+| 8. Beispiele | 90
+
+| Summe | 1080
+|===
+
+Die Summe der empfohlenen Zeiten (1080 Minuten bzw. 18 Stunden) entspricht der Netto-Lehrzeit einer dreitägigen Schulung (3 Tage à 4 × 90 Minuten = 1080 Minuten).
+Pausen, über Curriculum-Inhalte hinausgehende Diskussionen und Pufferzeiten sind darin nicht enthalten und müssen von Schulungsanbietern zusätzlich eingeplant werden.
+// end::DE[]
+
+// tag::EN[]
+=== Structure, Duration and Teaching Methods
+
+Study times given in the following sections of the curriculum are just recommendations.
+The duration of a training course should be at least three days, but may as well be longer.
+Providers may vary in their approach to duration, teaching methods, the type and structure of exercises as well as the detailed course outline.
+The types (domains and technologies) of examples and exercises can be determined individually by training providers.
+
+**Note:** The order of the chapters does not dictate the layout of a training course.
+Providers can adjust this for didactic reasons.
+
+[cols="<,>", options="header,footer"]
+|===
+| Content | Recommended Duration (min)
+
+| 1. Architecture Organization and Approaches | 90
+
+| 2. Modularization | 150
+
+| 3. Large Systems Design | 180
+
+| 4. Distributed Systems | 240
+
+| 5. Data Modeling | 90
+
+| 6. Testable Architecture | 90
+
+| 7. Architecture Evaluation and Analysis | 150
+
+| 8. Examples | 90
+
+| Total | 1080
+|===
+
+The sum of recommended durations (1080 minutes, or 18 hours) equals the net teaching time of a three-day course (3 days of 4 × 90-minute sessions = 1080 minutes).
+Breaks, discussions beyond the scope of the curriculum, and buffer time are not included and must be planned for separately by training providers.
+// end::EN[]

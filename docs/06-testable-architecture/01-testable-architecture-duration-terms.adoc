@@ -1,0 +1,41 @@
+// tag::DE[]
+== Testbare Architektur
+
+|===
+| Dauer: 60 Min. | Übungszeit: 30 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, Architekturen und insbesondere Schnittstellen so zu gestalten, dass Bausteine und Systeme gut testbar sind.
+Sie lernen Zusammenhänge zu testgetriebenen Vorgehensweisen und Testbarkeitsmuster kennen.
+
+=== Wesentliche Begriffe
+
+Testbarkeit;
+Test-Driven Development (TDD);
+Behavior-Driven Development (BDD);
+Consumer-Driven Contract Testing (CDCT);
+Testbarkeitsmuster
+// end::DE[]
+
+// tag::EN[]
+== Testable Architecture
+
+|===
+| Duration: 60 min. | Exercises: 30 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to design architectures, and in particular interfaces, so that building blocks and systems are well testable.
+Participants learn about the relation to test-driven approaches and about testability patterns.
+
+=== Essential Terms
+
+testability;
+test-driven development (TDD);
+behavior-driven development (BDD);
+consumer-driven contract testing (CDCT);
+testability patterns
+// end::EN[]

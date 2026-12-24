@@ -1,0 +1,11 @@
+// header file for curriculum section 1: Architecture organization and approaches
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-architecture-organization-duration-terms.adoc[{include_configuration}]
+
+=== {learning-goals}
+
+include::./LG-01-01.adoc[{include_configuration}]
+
+include::./LG-01-02.adoc[{include_configuration}]

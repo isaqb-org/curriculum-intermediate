@@ -1,0 +1,44 @@
+<<<
+// tag::DE[]
+=== Abgrenzung
+
+Dieser Lehrplan reflektiert den aus heutiger Sicht des iSAQB e.V. notwendigen und sinnvollen Inhalt zur Erreichung der Lernziele des CPSA-I.
+Er stellt keine vollständige Beschreibung des Wissensgebiets „Softwarearchitektur“ dar.
+
+Folgende Themen oder Konzepte sind *nicht Bestandteil des CPSA-I*:
+
+* konkrete Implementierungstechnologien, -frameworks oder -bibliotheken
+* Programmierung oder Programmiersprachen
+* spezifische Vorgehensmodelle
+* Grundlagen oder Notationen der Modellierung (wie etwa UML)
+* Systemanalyse und Requirements Engineering (siehe dazu das Ausbildungs- und Zertifizierungsprogramm des IREB e. V., https://ireb.org, International Requirements Engineering Board)
+* Test (siehe dazu das Ausbildungs- und Zertifizierungsprogramm des ISTQB e. V., https://istqb.org, International Software Testing Qualification Board); der Lehrplan behandelt lediglich die Gestaltung testbarer Architekturen
+* Projekt- oder Produktmanagement
+* Einführung in spezifische Werkzeuge
+* Spezialthemen einzelner Systemklassen oder Domänen, wie sie im Advanced Level vertieft werden.
+
+Die Inhalte des CPSA-F werden vorausgesetzt und hier nicht erneut vermittelt.
+Ziel des Trainings ist es, die Grundlagen für den Erwerb der für den jeweiligen Einsatzfall notwendigen weiterführenden Kenntnisse und Fertigkeiten zu vermitteln.
+// end::DE[]
+
+// tag::EN[]
+=== Out of Scope
+
+This curriculum reflects the contents currently considered by the iSAQB members to be necessary and useful for achieving the learning goals of CPSA-I.
+It is not a comprehensive description of the entire domain of 'software architecture'.
+
+The following topics or concepts are not part of CPSA-I:
+
+* specific implementation technologies, frameworks or libraries
+* programming or programming languages
+* specific process models
+* fundamentals of modelling notations (such as UML) or fundamentals of modelling itself
+* system analysis and requirements engineering (please refer to the education and certification program by IREB e. V., https://ireb.org, International Requirements Engineering Board)
+* software testing (please refer to the education and certification program by ISTQB e.V., https://istqb.org, International Software Testing Qualification Board); this curriculum only covers the design of testable architectures
+* project or product management
+* introduction to specific software tools
+* specialized topics of individual system classes or domains, as deepened in the Advanced Level.
+
+The contents of CPSA-F are assumed and are not taught again.
+The aim of the training is to provide the basics for acquiring the advanced knowledge and skills required for the respective application.
+// end::EN[]

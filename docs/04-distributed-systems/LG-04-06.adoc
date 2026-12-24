@@ -1,0 +1,21 @@
+// tag::DE[]
+[[LG-04-06]]
+==== LZ 04-06: Schnittstellen verteilter Systeme entwerfen und spezifizieren (R1-R3)
+
+Softwarearchitekt:innen können Schnittstellen verteilter Systeme entwerfen und spezifizieren.
+Zusätzlich zu den aus dem Foundation Level bekannten Charakteristika von Schnittstellen kennen sie Implementierungsansätze für synchrone {glossary_url}service[Remote-Service-Schnittstellen], etwa (R3):
+
+* prozedurorientiert (etwa: GraphQL, WS-*/SOAP-basierte Webservices)
+* ressourcenorientiert (REST, REpresentational State Transfer)
+// end::DE[]
+
+// tag::EN[]
+[[LG-04-06]]
+==== LG 04-06: Design and Define Interfaces of Distributed Systems (R1-R3)
+
+Software architects can design and specify interfaces of distributed systems.
+In addition to the interface characteristics known from the Foundation Level, they know implementation approaches for synchronous remote {glossary_url}service[service interfaces], such as (R3):
+
+* procedure-oriented (e.g. GraphQL or WS-*/SOAP-based web services)
+* resource-oriented (REST, REpresentational State Transfer)
+// end::EN[]

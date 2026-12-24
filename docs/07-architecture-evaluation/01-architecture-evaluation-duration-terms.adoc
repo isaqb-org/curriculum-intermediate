@@ -1,0 +1,41 @@
+// tag::DE[]
+== Architekturbewertung und -analyse
+
+|===
+| Dauer: 90 Min. | Übungszeit: 60 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, Softwarearchitekturen qualitativ und quantitativ zu bewerten und kontinuierlich zu überprüfen.
+Sie lernen Fitness Functions und deren Bedeutung für evolutionäre Architekturen kennen.
+
+=== Wesentliche Begriffe
+
+Architekturanalyse;
+qualitative Bewertung;
+quantitative Bewertung;
+Fitness Function;
+evolutionäre Architektur
+// end::DE[]
+
+// tag::EN[]
+== Architecture Evaluation and Analysis
+
+|===
+| Duration: 90 min. | Exercises: 60 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to evaluate software architectures qualitatively and quantitatively and to review them continuously.
+Participants learn about fitness functions and their significance for evolutionary architectures.
+
+=== Essential Terms
+
+architecture analysis;
+qualitative evaluation;
+quantitative evaluation;
+fitness function;
+evolutionary architecture
+// end::EN[]

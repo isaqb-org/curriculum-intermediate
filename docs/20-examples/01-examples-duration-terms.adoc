@@ -1,32 +1,26 @@
 // tag::DE[]
+== Beispiele für Softwarearchitekturen
+
 |===
-| Dauer: XXX Min. | Übungszeit: XXX Min.
+| Dauer: 90 Min. | Übungszeit: Keine
 |===
 
-Dieser Abschnitt ist nicht prüfungsrelevant.
+Dieser Abschnitt MUSS in der Schulung behandelt werden (z. B. anhand eines konkreten praktischen Beispiels), ist jedoch nicht prüfungsrelevant.
 
-=== Begriffe und Konzepte
-Innerhalb jeder lizenzierten Schulung muss mindestens ein Beispiel für {curriculum-short} vorgestellt werden.
-
-Art und Ausprägung der vorgestellten Beispiele können von der Schulung bzw. den Interessen der Teilnehmer abhängen und werden seitens iSAQB nicht vorgegeben.
+Innerhalb jeder lizenzierten Schulung muss mindestens ein Beispiel für große oder verteilte Systeme vorgestellt werden.
+Art und Ausprägung der vorgestellten Beispiele können von der Schulung bzw. den Interessen der Teilnehmenden abhängen und werden seitens iSAQB nicht vorgegeben.
 // end::DE[]
 
-
 // tag::EN[]
+== Examples of Software Architectures
+
 |===
-| Duration: XXX min | Practice time: XXX min
+| Duration: 90 min. | Exercises: none
 |===
 
-This section is not examinable.
+This section MUST be covered in training (e.g., using a concrete, practical example), although it is not relevant for the exam.
 
-=== Terms and Principles
-In every licensed training session, at least one example for {curriculum-short} must be presented.
-
+In every licensed training, at least one example of a large or distributed system must be presented.
 Type and structure of the examples presented may depend on the training and participants' interests.
 They are not prescribed by iSAQB.
 // end::EN[]
-
-[NOTE]
-====
-Sinnvolle Zeiten für Dauer und Übungszeit eintragen.
-====
