@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-05-04]]
+==== LZ 05-04: Datenzugriff und Datenevolution gestalten (R2-R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-04]]
+==== LG 05-04: Design Data Access and Data Evolution (R2-R3)
+
+tbd.
+// end::EN[]

@@ -1,0 +1,32 @@
+// tag::DE[]
+[[LG-03-02]]
+==== LZ 03-02: Wichtige Architekturmuster beschreiben, erklären und angemessen anwenden (R1, R3)
+
+Softwarearchitekt:innen können die folgenden Muster beschreiben und erklären, deren Vor- und Nachteile benennen und entscheiden, wann sie diese einsetzen (R3):
+
+* {glossary_url}ports-and-adapters[Ports and Adapters] (Synonyme: Onion-Architektur, Hexagonale Architektur, Clean Architecture)
+* {glossary_url}blackboard[Blackboard]
+* {glossary_url}plugin[Plugin]
+* {glossary_url}model-view-controller[MVC] (Model View Controller), {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel), {glossary_url}model-view-update[MVU] (Model View Update), {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
+* {glossary_url}observer[Observer], {glossary_url}visitor[Visitor], {glossary_url}combinator[Combinator]
+
+Muster für verteilte Systeme werden in Kapitel 4 behandelt.
+// end::DE[]
+
+// tag::EN[]
+[[LG-03-02]]
+==== LG 03-02: Describe, Explain and Apply Important Architectural Patterns (R1, R3)
+
+Software architects can describe and explain the following patterns, name their advantages and disadvantages, and decide when to apply them (R3):
+
+* {glossary_url}ports-and-adapters[ports and adapters] (synonyms: hexagonal architecture, onion architecture, clean architecture)
+* {glossary_url}blackboard[blackboard]
+* {glossary_url}plugin[plugin]
+* {glossary_url}model-view-controller[MVC] (Model View Controller), {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel), {glossary_url}model-view-update[MVU] (Model View Update), {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
+* {glossary_url}observer[observer], {glossary_url}visitor[visitor], {glossary_url}combinator[combinator]
+
+Patterns for distributed systems are covered in chapter 4.
+// end::EN[]
+
+===== {references}
+<<buschmanna>>, <<fowler>>, <<gof>>

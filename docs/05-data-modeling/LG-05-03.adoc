@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-05-03]]
+==== LZ 05-03: Daten in verteilten Systemen verstehen (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-03]]
+==== LG 05-03: Understand Data in Distributed Systems (R3)
+
+tbd.
+// end::EN[]

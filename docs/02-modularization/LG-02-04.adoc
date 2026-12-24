@@ -1,0 +1,24 @@
+// tag::DE[]
+[[LG-02-04]]
+==== LZ 02-04: Domain-Driven Design anwenden (R3)
+
+Softwarearchitekt:innen kennen Domain-Driven Design, siehe <<evans>>, und können es zur Modularisierung eines Systems einsetzen:
+
+* Bounded Context
+* Ubiquitous Language
+* Strategic Design
+// end::DE[]
+
+// tag::EN[]
+[[LG-02-04]]
+==== LG 02-04: Apply Domain-Driven Design (R3)
+
+Software architects know domain-driven design, see <<evans>>, and can use it to modularize a system:
+
+* bounded context
+* ubiquitous language
+* strategic design
+// end::EN[]
+
+===== {references}
+<<evans>>

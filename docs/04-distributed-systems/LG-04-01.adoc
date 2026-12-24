@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-04-01]]
+==== LZ 04-01: Randbedingungen verteilter Systeme kennen (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-04-01]]
+==== LG 04-01: Know the Constraints of Distributed Systems (R3)
+
+tbd.
+// end::EN[]

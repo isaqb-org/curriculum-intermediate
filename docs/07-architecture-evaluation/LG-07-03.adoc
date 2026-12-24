@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-07-03]]
+==== LZ 07-03: Fitness Functions und evolutionäre Architektur einsetzen (R3)
+
+tbd. Siehe auch <<LG-01-02>>.
+// end::DE[]
+
+// tag::EN[]
+[[LG-07-03]]
+==== LG 07-03: Use Fitness Functions and Evolutionary Architecture (R3)
+
+tbd. See also <<LG-01-02>>.
+// end::EN[]

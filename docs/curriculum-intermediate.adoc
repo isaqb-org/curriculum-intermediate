@@ -1,0 +1,54 @@
+// handle numerous attributes. Successful inclusion of this file
+// is ABSOLUTELY NECESSARY!!
+include::config/setup.adoc[]
+
+ifeval::["{language}" == "DE"]
+= Curriculum für Certified Professional for Software Architecture (CPSA)^(R)^{title-break}**Intermediate Level**
+:toc-title: Inhaltsverzeichnis
+endif::[]
+ifeval::["{language}" == "EN"]
+= Curriculum for Certified Professional for Software Architecture (CPSA)^(R)^{title-break}**Intermediate Level**
+endif::[]
+// define terms for toc, learning_goals
+include::config/i18n-definitions.adoc[tags={language}]
+
+<<<
+:sectnums!:
+[#copyright]
+== {copyright-title}
+include::../license-copyright/copyright.adoc[{include_configuration}]
+
+<<<
+toc::[]
+
+<<<
+:sectnums!:
+include::00-preamble/00-introduction.adoc[]
+
+<<<
+:sectnums:
+include::01-architecture-organization/00-architecture-organization.adoc[]
+
+<<<
+include::02-modularization/00-modularization.adoc[]
+
+<<<
+include::03-large-systems-design/00-large-systems-design.adoc[]
+
+<<<
+include::04-distributed-systems/00-distributed-systems.adoc[]
+
+<<<
+include::05-data-modeling/00-data-modeling.adoc[]
+
+<<<
+include::06-testable-architecture/00-testable-architecture.adoc[]
+
+<<<
+include::07-architecture-evaluation/00-architecture-evaluation.adoc[]
+
+<<<
+include::20-examples/00-examples.adoc[]
+
+<<<
+include::99-references/00-references.adoc[]

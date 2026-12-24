@@ -1,0 +1,21 @@
+// tag::DE[]
+[[LG-06-01]]
+==== LZ 06-01: Schnittstellen für Testbarkeit entwerfen (R3)
+
+Softwarearchitekt:innen können Schnittstellen so entwerfen, dass Bausteine und Systeme testbar sind, und kennen den Bezug zu:
+
+* Test-Driven Development (TDD)
+* Behavior-Driven Development (BDD)
+* Consumer-Driven Contract Testing (CDCT)
+// end::DE[]
+
+// tag::EN[]
+[[LG-06-01]]
+==== LG 06-01: Design Interfaces for Testability (R3)
+
+Software architects can design interfaces so that building blocks and systems are testable, and know the relation to:
+
+* test-driven development (TDD)
+* behavior-driven development (BDD)
+* consumer-driven contract testing (CDCT)
+// end::EN[]

@@ -1,0 +1,26 @@
+// tag::DE[]
+[[LG-01-02]]
+==== LZ 01-02: Ansätze der Architekturentwicklung kennen und anwenden (R3)
+
+Softwarearchitekt:innen kennen verschiedene Ansätze der Architekturentwicklung, können deren Prinzipien sowie Vor- und Nachteile erläutern und für einen gegebenen Kontext einen geeigneten Ansatz wählen:
+
+* Evolutionäre Architektur, siehe <<ford>> (R3)
+* Quality-Driven Software Architecture, siehe <<bass>> (R3)
+* Funktionale Softwarearchitektur (R3)
+* Modellgetriebener und modellbasierter Entwurf, einschließlich Simulation (R3)
+// end::DE[]
+
+// tag::EN[]
+[[LG-01-02]]
+==== LG 01-02: Know and Apply Approaches to Architecture Development (R3)
+
+Software architects know different approaches to developing architectures, can explain their principles, advantages and disadvantages, and can choose a suitable approach for a given context:
+
+* evolutionary architecture, see <<ford>> (R3)
+* quality-driven software architecture, see <<bass>> (R3)
+* functional software architecture (R3)
+* model-driven and model-based design, including simulation (R3)
+// end::EN[]
+
+===== {references}
+<<bass>>, <<ford>>

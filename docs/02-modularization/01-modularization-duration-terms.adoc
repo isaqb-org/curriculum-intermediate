@@ -1,0 +1,47 @@
+// tag::DE[]
+== Modularisierung
+
+|===
+| Dauer: 90 Min. | Übungszeit: 60 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, große Systeme in Bausteine zu zerlegen und Modularität über die Lebensdauer eines Systems zu erreichen und zu erhalten.
+Sie lernen Techniken zur Zerlegung großer Systeme kennen und wenden Domain-Driven Design zur Modularisierung an.
+
+=== Wesentliche Begriffe
+
+Modularität;
+{glossary_url}coupling[Kopplung];
+{glossary_url}cohesion[Kohäsion];
+{glossary_url}dependency-injection[Dependency Injection];
+Zerlegung;
+Domain-Driven Design;
+Bounded Context;
+Ubiquitous Language
+// end::DE[]
+
+// tag::EN[]
+== Modularization
+
+|===
+| Duration: 90 min. | Exercises: 60 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to decompose large systems into building blocks and to achieve and maintain modularity over the lifetime of a system.
+Participants learn techniques for decomposing large systems and apply domain-driven design for modularization.
+
+=== Essential Terms
+
+modularity;
+{glossary_url}coupling[coupling];
+{glossary_url}cohesion[cohesion];
+{glossary_url}dependency-injection[dependency injection];
+decomposition;
+domain-driven design;
+bounded context;
+ubiquitous language
+// end::EN[]

@@ -1,0 +1,17 @@
+// tag::DE[]
+[[LG-02-03]]
+==== LZ 02-03: Große Systeme zerlegen (R3)
+
+Softwarearchitekt:innen kennen Techniken zur Zerlegung großer Systeme in Bausteine und können diese anwenden.
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-02-03]]
+==== LG 02-03: Decompose (Large) Systems (R3)
+
+Software architects know and can apply techniques for decomposing large systems into building blocks.
+
+tbd.
+// end::EN[]

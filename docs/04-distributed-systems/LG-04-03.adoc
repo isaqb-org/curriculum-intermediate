@@ -1,0 +1,33 @@
+// tag::DE[]
+[[LG-04-03]]
+==== LZ 04-03: Muster für verteilte Systeme beschreiben, erklären und angemessen anwenden (R3)
+
+Softwarearchitekt:innen können die folgenden Muster beschreiben und erklären, deren Vor- und Nachteile benennen und entscheiden, wann sie diese einsetzen:
+
+* {glossary_url}microservice[Microservices]
+* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
+* {glossary_url}event-sourcing[Event Sourcing]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}remote-procedure-call[Remote Procedure Call]
+* Event-Driven Architecture
+* {glossary_url}broker[Broker]
+* {glossary_url}proxy[Proxy]
+* Integrations- und Messaging-Patterns
+// end::DE[]
+
+// tag::EN[]
+[[LG-04-03]]
+==== LG 04-03: Describe, Explain and Apply Patterns for Distributed Systems (R3)
+
+Software architects can describe and explain the following patterns, name their advantages and disadvantages, and decide when to apply them:
+
+* {glossary_url}microservice[microservices]
+* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
+* {glossary_url}event-sourcing[event sourcing]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}remote-procedure-call[remote procedure call]
+* event-driven architecture
+* {glossary_url}broker[broker]
+* {glossary_url}proxy[proxy]
+* integration and messaging patterns
+// end::EN[]

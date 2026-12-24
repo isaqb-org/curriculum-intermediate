@@ -1,0 +1,49 @@
+// tag::DE[]
+== Datenmodellierung
+
+|===
+| Dauer: 60 Min. | Übungszeit: 30 Min.
+|===
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden in die Lage zu versetzen, Datenspeicher und Datenbanksysteme begründet auszuwählen und Datenhaltung in Systemen, auch in verteilten, zu gestalten.
+Sie lernen Konsistenz, Transaktionen und nebenläufigen Zugriff sowie Datenzugriff und Datenevolution zu berücksichtigen.
+
+=== Wesentliche Begriffe
+
+Datenmodell;
+Speichermodell;
+Datenbanksystem;
+Konsistenz;
+Transaktion;
+nebenläufiger Zugriff;
+Daten in verteilten Systemen;
+Datenzugriff;
+Datenevolution
+// end::DE[]
+
+// tag::EN[]
+== Data Modeling
+
+|===
+| Duration: 60 min. | Exercises: 30 min.
+|===
+
+=== Purpose
+
+The purpose of this section is to enable participants to select data stores and database systems on a sound basis and to design data management in systems, including distributed ones.
+Participants learn to take consistency, transactions and concurrent access as well as data access and data evolution into account.
+
+=== Essential Terms
+
+data model;
+storage model;
+database system;
+consistency;
+transaction;
+concurrent access;
+data in distributed systems;
+data access;
+data evolution
+// end::EN[]

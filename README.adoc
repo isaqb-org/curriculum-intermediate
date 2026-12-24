@@ -24,7 +24,7 @@ based on a set of AsciiDoc files.
 |Path |Purpose
 
 |`docs/`
-|The curriculum content. `curriculum-template.adoc` is the root structure file;
+|The curriculum content. `curriculum-intermediate.adoc` is the root structure file;
 content is organized into `00a-preamble/`, `00b-basics/`, one `NN-<short-title>/`
 directory per learning module, `20-examples/` and `99-references/`. Per-curriculum
 configuration lives in `docs/config/setup.adoc`.
@@ -122,7 +122,7 @@ Any key can be overridden for a single run via an environment variable, e.g.
 == Creating a new curriculum from this template
 
 . Click *Use this template* in the GitHub UI.
-. Rename `docs/curriculum-template.adoc` to match your curriculum, e.g. `docs/curriculum-flex.adoc`.
+. Rename `docs/curriculum-intermediate.adoc` to match your curriculum, e.g. `docs/curriculum-flex.adoc`.
 . In `build.config`, set `CURRICULUM_FILE` to that name *without* the `.adoc` suffix, e.g.
 `curriculum-flex`.
 . In `docs/config/setup.adoc`, set the curriculum metadata:

@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-04-05]]
+==== LZ 04-05: Konzepte von Cloud-Architekturen kennen (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-04-05]]
+==== LG 04-05: Know Cloud Architecture Concepts (R3)
+
+tbd.
+// end::EN[]

@@ -1,0 +1,61 @@
+// tag::DE[]
+=== Was dieser Lehrplan enthält
+
+Dieser Lehrplan für den _Certified Professional for Software Architecture – Intermediate Level_ (CPSA-I) beinhaltet die Lernziele, die über das Foundation Level hinausgehen und die man beherrschen sollte, um die Architektur größerer und verteilter Systeme zu verantworten.
+Er baut auf dem Lehrplan des _CPSA Foundation Level_ (CPSA-F) auf und vertieft dessen Themen.
+Seine Struktur orientiert sich an den Aufgaben, die Softwarearchitekt:innen bei der Gestaltung und Weiterentwicklung solcher Systeme wahrnehmen:
+
+* Einordnung der Architekturarbeit in die Organisation und Wahl geeigneter Vorgehensansätze
+* Modularisierung und Zerlegung großer Systeme
+* Entwurf großer und verteilter Systeme, einschließlich Schnittstellen, Deployment und Daten
+* Gestaltung testbarer Architekturen
+* Bewertung und Analyse von Softwarearchitekturen
+
+=== Was vermittelt eine Intermediate-Level-Schulung?
+
+Lizenzierte Schulungen zum _Certified Professional for Software Architecture – Intermediate Level_ (CPSA-I) vermitteln vertiefende Kenntnisse und Fertigkeiten für den Entwurf angemessener Softwarearchitekturen für mittlere bis große und verteilte IT-Systeme.
+
+Die Teilnehmenden erweitern und vertiefen die im Foundation Level erworbenen Grundlagen.
+Sie lernen, wesentliche Entwurfsentscheidungen für größere Systeme zu treffen, deren Vor- und Nachteile abzuwägen und die Qualität von Architekturen systematisch zu bewerten.
+Schulungen zum CPSA-I sind unabhängig von spezifischen Technologien, Vorgehensmodellen, Programmiersprachen oder Werkzeugen.
+
+Im Mittelpunkt steht der Erwerb folgender Fähigkeiten:
+
+* die Rolle von Softwarearchitekt:innen im Zusammenspiel mit anderen Stakeholdern und Organisationseinheiten auszugestalten und geeignete Ansätze der Architekturentwicklung zu wählen
+* große Systeme zu modularisieren und in Bausteine zu zerlegen, auch mit Hilfe von Domain-Driven Design
+* Architekturmuster, Entwurfsprinzipien und Querschnittskonzepte für große Systeme auszuwählen und anzuwenden
+* verteilte Systeme zu entwerfen und dabei deren Randbedingungen, Muster, Schnittstellen, Deployment und Datenhaltung zu berücksichtigen
+* Architekturen testbar zu gestalten
+* Architekturen qualitativ und quantitativ zu bewerten und kontinuierlich zu überprüfen.
+// end::DE[]
+
+// tag::EN[]
+=== What Does this Curriculum Contain
+
+This curriculum for the Certified Professional for Software Architecture – Intermediate Level (CPSA-I) outlines the learning goals that go beyond the Foundation Level and that should be mastered to take responsibility for the architecture of larger and distributed systems.
+It builds on the curriculum of the CPSA Foundation Level (CPSA-F) and deepens its topics.
+It is structured along the tasks software architects perform when designing and evolving such systems:
+
+* Placing architecture work within the organization and choosing suitable development approaches
+* Modularizing and decomposing large systems
+* Designing large and distributed systems, including interfaces, deployment and data
+* Designing testable architectures
+* Evaluating and analyzing software architectures
+
+=== What Does an Intermediate Level Training Convey?
+
+Licensed Certified Professional for Software Architecture – Intermediate Level (CPSA-I) trainings provide participants with in-depth knowledge and skills required to design software architectures adequate for medium-sized to large and distributed IT systems.
+
+Participants extend and deepen the foundations acquired in the Foundation Level.
+They learn to take essential design decisions for larger systems, to weigh their advantages and disadvantages, and to evaluate the quality of architectures systematically.
+CPSA-I trainings are independent of specific technologies, process models, programming languages or tools.
+
+Focus is education and training of the following skills:
+
+* shape the role of software architects in relation to other stakeholders and organizational units, and choose suitable approaches to architecture development
+* modularize and decompose large systems into building blocks, also with the help of domain-driven design
+* select and apply architectural patterns, design principles and cross-cutting concepts for large systems
+* design distributed systems, taking into account their constraints, patterns, interfaces, deployment and data storage
+* design architectures to be testable
+* evaluate architectures qualitatively and quantitatively and review them continuously.
+// end::EN[]

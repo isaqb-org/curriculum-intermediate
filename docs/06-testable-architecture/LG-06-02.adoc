@@ -1,0 +1,13 @@
+// tag::DE[]
+[[LG-06-02]]
+==== LZ 06-02: Testbarkeitsmuster kennen (R3)
+
+tbd.
+// end::DE[]
+
+// tag::EN[]
+[[LG-06-02]]
+==== LG 06-02: Know Testability Patterns (R3)
+
+tbd.
+// end::EN[]
