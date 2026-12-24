@@ -1,31 +1,23 @@
 === {learning-goals}
 
-
 // tag::DE[]
-[[LZ-6-1]]
-==== LZ 6-1: Dies ist das erste Lernziel in Kapitel 6, lorem ipsum sit dolor
-
-Hier wird beschrieben, was Teilnehmer:innen in diesem Lernziel lernen sollen. Das kann in Prosa-Text
-in ganzen Sätzen oder in Aufzählungen mit Unterpunkten erfolgen. Dabei kann auch unterschieden werden,
-wie wichtig einzelne Aspekte des Lernziels sind. Es kann hier bereits auf Literatur verwiesen werden.
-
-* Erstes Teilziel
-* Zweites Unterthema
-* Dritter Aspekt
-
-[[LZ-6-2]]
-==== LZ 6-2: Hier ist ein zweites Lernziel in diesem Kapitel
-tbd.
 // end::DE[]
 
 // tag::EN[]
 [[LG-6-1]]
-==== LG 6-1: TBD
-tbd.
+==== LG 6-1: Design Interfaces for Testability (R3)
+
+Software architects can design interfaces so that building blocks and systems are testable, and know the relation to:
+
+* test-driven development (TDD)
+* behavior-driven development (BDD)
+* consumer-driven contract testing (CDCT)
 
 [[LG-6-2]]
-==== LG 6-2: TBD
+==== LG 6-2: Know Testability Patterns (R3)
+
 tbd.
+
 // end::EN[]
 
 [NOTE]
